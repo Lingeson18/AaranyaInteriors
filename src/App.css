@@ -1,0 +1,22 @@
+/* Minimal App.css, mostly relying on Tailwind */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Smooth Image reveals */
+.image-reveal {
+  overflow: hidden;
+  position: relative;
+}
+.image-reveal img {
+  transition: transform 0.8s ease;
+}
+.image-reveal:hover img {
+  transform: scale(1.05);
+}
